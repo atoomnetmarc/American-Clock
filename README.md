@@ -1,3 +1,5 @@
+![](example.png)
+
 # American Clock - HH:SS:MM
 
 A patriotic digital clock displaying time in **HH:SS:MM** format with an American red/white/blue theme and subtle stars animation.
