@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>American Clock - HH:SS:MM</title>
+    <link href="css/clock.css" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="clock-container">
+      <div class="clock-display">
+        <span class="time-segment hours" id="hours">12</span>
+        <span class="colon">:</span>
+        <span class="time-segment seconds" id="seconds">00</span>
+        <span class="colon">:</span>
+        <span
+          class="time-segment minutes"
+          id="minutes"
+          title="Monthly Meetings = YYYY/DD/MM"
+          >00</span
+        >
+      </div>
+      <div class="ampm-display" id="ampm">AM</div>
+      <div class="timezone-display">Eastern Standard Time (EST, no DST)</div>
+    </div>
+    <script src="js/clock.js"></script>
+  </body>
+</html>
